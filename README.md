@@ -63,10 +63,11 @@ Software developer with a background in Systems Analysis and Development. I like
 <div align="center">
   <img alt="GitHub Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AshbornXS&theme=gruvbox">
   <br>
-  <img alt="GitHub Stats" width="50%" src="https://github-readme-stats.vercel.app/api?username=AshbornXS&show_icons=true&hide=issues&hide_border=true&theme=gruvbox&text_bold=false">
-  <img alt="Top Languages" width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshbornXS&hide=html&hide_border=true&theme=gruvbox&layout=compact&text_bold=false">
+  <img alt="GitHub Stats" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AshbornXS&theme=gruvbox">
+  <img alt="Most Commit Languages" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AshbornXS&theme=gruvbox">
   <br>
-  <img alt="Trophies" width="70%" src="https://github-profile-trophy.vercel.app/?username=AshbornXS&theme=gruvbox">
+  <img alt="Repos per Language" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AshbornXS&theme=gruvbox">
+  <img alt="Productive Time" width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AshbornXS&theme=gruvbox">
   <br>
   <img alt="Views" src="https://komarev.com/ghpvc/?username=AshbornXS&label=Views&color=blueviolet">
 </div>
