@@ -1,0 +1,69 @@
+<h1 align="center">Hi, I'm AshbornXS <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/></h1>
+<h3 align="center">Back-end Developer | Mobile Developer | IoT Enthusiast</h3>
+
+<br>
+
+## 👨‍💻 About Me
+
+Software developer with a background in Systems Analysis and Development. I enjoy building reliable back-ends, native mobile apps and connected IoT devices.
+
+- 🔭 Focused on **Back-end Development** — REST APIs, data modeling and integrations.
+- 📱 Building native **Android** apps with **Kotlin**.
+- 🔌 Tinkering with **IoT** hardware like the **ESP32**.
+- 💬 Ask me about **Java, Node.js, REST APIs and SQL**.
+- 🌎 Advanced English · analytical thinking · teamwork.
+
+---
+
+### 🛠️ Tech Stack
+
+**Languages**
+<br>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=fff">
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white">
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
+
+**Back-end & Mobile**
+<br>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white">
+
+**Databases**
+<br>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black">
+
+**Tools & Hosting**
+<br>
+<img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
+<img src="https://img.shields.io/badge/Netlify-000000?style=flat-square&logo=netlify&logoColor=00C7B7">
+<img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white">
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img alt="GitHub Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AshbornXS&theme=gruvbox">
+  <br>
+  <img alt="GitHub Stats" width="50%" src="https://github-readme-stats.vercel.app/api?username=AshbornXS&show_icons=true&hide=issues&hide_border=true&theme=gruvbox&text_bold=false">
+  <img alt="Top Languages" width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AshbornXS&hide=html&hide_border=true&theme=gruvbox&layout=compact&text_bold=false">
+  <br>
+  <img alt="Trophies" width="70%" src="https://github-profile-trophy.vercel.app/?username=AshbornXS&theme=gruvbox">
+  <br>
+  <img alt="Views" src="https://komarev.com/ghpvc/?username=AshbornXS&label=Views&color=blueviolet">
+</div>
+
+<br>
+<div align="center">
+  <img alt="github-snake" src="https://github.com/AshbornXS/AshbornXS/blob/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</div>
